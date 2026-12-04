@@ -12,7 +12,13 @@ HAL東京の Azure の授業課題です。定期テスト前に、同じ学校�
 - **技術**：Python / Flask、Azure Table Storage（質問・回答）、Azure Blob Storage（画像）
 - **要件定義**：[requirements.md](requirements.md)
 
-`AZURE_STORAGE_CONNECTION_STRING` を環境変数に設定して `app.py` を起動します。
+依存パッケージを入れ、`AZURE_STORAGE_CONNECTION_STRING` を環境変数に設定してから起動します。
+
+```bash
+pip install -r requirements.txt
+export AZURE_STORAGE_CONNECTION_STRING="..."
+python app.py
+```
 
 ## English
 
@@ -22,7 +28,13 @@ A class assignment for the Azure course at HAL Tokyo: a board where high school 
 - **Tech**: Python / Flask, Azure Table Storage (questions and answers), Azure Blob Storage (images)
 - **Requirements** (Japanese): [requirements.md](requirements.md)
 
-Set `AZURE_STORAGE_CONNECTION_STRING` as an environment variable and run `app.py`.
+Install the dependencies, set `AZURE_STORAGE_CONNECTION_STRING` as an environment variable, then run the app.
+
+```bash
+pip install -r requirements.txt
+export AZURE_STORAGE_CONNECTION_STRING="..."
+python app.py
+```
 
 ## 中文
 
@@ -32,4 +44,10 @@ HAL 东京 Azure 课程的作业。定期考试前，同一所学校的高中生
 - **技术**：Python / Flask、Azure Table Storage（问题和回答）、Azure Blob Storage（图片）
 - **需求定义**（日文）：[requirements.md](requirements.md)
 
-把 `AZURE_STORAGE_CONNECTION_STRING` 设为环境变量后运行 `app.py`。
+先安装依赖，把 `AZURE_STORAGE_CONNECTION_STRING` 设为环境变量，再启动应用。
+
+```bash
+pip install -r requirements.txt
+export AZURE_STORAGE_CONNECTION_STRING="..."
+python app.py
+```
